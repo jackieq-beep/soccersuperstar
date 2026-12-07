@@ -335,6 +335,8 @@ body.menu-open { overflow: hidden; }
   padding: 28px 0;
   border-top: 1px solid var(--line);
 }
+.faq-page { padding-top: 150px; padding-bottom: clamp(64px, 8vw, 110px); }
+.section-heading h1 { font-size: clamp(2.1rem, 5vw, 4.4rem); line-height: 1; }
 .faq-q { font-size: clamp(1.05rem, 1.35vw, 1.2rem); line-height: 1.25; letter-spacing: -0.02em; }
 .faq-a { color: var(--muted); }
 
@@ -601,3 +603,7 @@ html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
 }
+
+/* links inside FAQ answers */
+.faq-a a { text-decoration: underline; text-underline-offset: 3px; }
+.faq-a a:hover { color: var(--accent); }
