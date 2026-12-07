@@ -318,7 +318,7 @@ body.menu-open { overflow: hidden; }
 .news-card:not(:first-child) .news-media img { aspect-ratio: 1 / 1; }
 .news-card:not(:first-child) .news-badge { top: auto; bottom: 6px; left: 6px; right: 6px; padding: 3px 6px; font-size: 0.66rem; text-align: center; }
 .news-card:not(:first-child) .news-copy { padding-top: 0; }
-.news-card:not(:first-child) .news-copy h3 { font-size: 1.2rem; line-height: 1.15; margin-bottom: 4px; }
+.news-card:not(:first-child) .news-copy h3 { font-family: var(--body); font-weight: 800; letter-spacing: -0.01em; font-size: 1.12rem; line-height: 1.2; margin-bottom: 4px; }
 .news-card:not(:first-child) .news-copy > p:not(.news-when) { display: none; }
 .news-card:not(:first-child) .news-copy .news-when { margin-top: 0; font-size: 0.88rem; font-weight: 500; color: var(--ink-muted); }
 .news-ended .news-badge { background: #5b5470; }
@@ -476,6 +476,12 @@ html[lang="ja"] h1, html[lang="ja"] h2, html[lang="ja"] h3,
 html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { font-weight: 800; letter-spacing: 0; }
 html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h1 { line-height: 1.12; }
 
+/* News: one column until there is room for headlines beside the large post */
+@media (max-width: 1240px) {
+  .news-grid { grid-template-columns: minmax(0, 1fr); }
+  .news-card:first-child { grid-row: auto; }
+}
+
 /* ─────────────────────────────────────────────
    TABLETS AND SMALL LAPTOPS: menu moves behind a button
 ───────────────────────────────────────────── */
@@ -522,6 +528,7 @@ html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
   .feature-card:nth-child(even) { padding-top: 40px; }
   .footer-top { grid-template-columns: 1fr; }
+
   .proof-item { padding: 18px 8px; }
   .proof-item:nth-child(n+4) { padding-top: 0; }
   .proof-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
@@ -556,7 +563,7 @@ html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h
 
   .feature-grid { gap: 28px 16px; }
   .feature-card:nth-child(even) { padding-top: 28px; }
-  .feature-card h3 { font-size: 0.84rem; }
+  .feature-card h3 { font-family: var(--body); font-weight: 800; letter-spacing: -0.01em; font-size: 1rem; }
   .feature-card p { font-size: 0.9rem; }
 
   .modes-grid { grid-template-columns: 1fr; gap: 16px; }
@@ -569,8 +576,10 @@ html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h
 
   .news-grid { grid-template-columns: minmax(0, 1fr); border-radius: 26px; }
   .news-card:first-child { grid-row: auto; }
-  .news-card:not(:first-child) .news-media { width: 96px; }
-  .news-card:not(:first-child) .news-copy h3 { font-size: 1rem; }
+  .news-card:not(:first-child) { gap: 14px; padding: 14px; }
+  .news-card:not(:first-child) .news-media { width: 76px; }
+  .news-card:not(:first-child) .news-badge { font-size: 0.56rem; left: 3px; right: 3px; bottom: 4px; padding: 2px 3px; }
+  .news-card:not(:first-child) .news-copy h3 { font-size: 0.98rem; }
 
   .faq-item { grid-template-columns: 1fr; gap: 0; padding: 0; }
   .faq-q { position: relative; padding: 20px 34px 20px 0; cursor: pointer; }
@@ -607,3 +616,11 @@ html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h
 /* links inside FAQ answers */
 .faq-a a { text-decoration: underline; text-underline-offset: 3px; }
 .faq-a a:hover { color: var(--accent); }
+
+/* ─────────────────────────────────────────────
+   LINE BREAKS: no single word left alone on a line.
+   Headings and short centred text are split into even lines;
+   longer paragraphs avoid a lone last word.
+───────────────────────────────────────────── */
+h1, h2, h3, .hero-text, .section-subtext, .section-heading > p, .cta-panel > p, .feature-card p, .proof-item span, .footer-tagline, .social-note, .contact-note, figcaption { text-wrap: balance; }
+p { text-wrap: pretty; }

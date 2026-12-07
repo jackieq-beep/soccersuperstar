@@ -666,6 +666,11 @@
         node.parentNode.replaceChild(frag, node);
       });
 
+      // 3a. A sentence never starts with one word left at the end of a line:
+      //     its first two words are kept together.
+      document.querySelectorAll('main p, footer p, figcaption, .cookie-notice p').forEach(el => {
+        textNodes(el).forEach(n => { n.nodeValue = n.nodeValue.replace(/([.!?:])\s+(\S+) (?=\S)/g, '$1 $2\u00A0'); });
+      });
       // 3. Paragraphs: join the last two words with a non-breaking space
       document.querySelectorAll('main p, footer p, figcaption, .checklist li').forEach(el => {
         const nodes = textNodes(el);
