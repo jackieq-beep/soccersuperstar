@@ -252,7 +252,7 @@ body.menu-open { overflow: hidden; }
    WHAT PLAYERS LOVE: four white cards
 ───────────────────────────────────────────── */
 .love-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
-.love-card { background: #ffffff; color: var(--ink); border-radius: var(--radius); padding: clamp(24px, 2.4vw, 32px); border-top: 8px solid var(--accent); }
+.love-card { background: #ffffff; color: var(--ink); border-radius: var(--radius); padding: clamp(24px, 2.4vw, 32px); }
 .love-card h3 { font-size: 1.15rem; line-height: 1.1; color: var(--bg); margin-bottom: 12px; }
 .love-card p { color: var(--ink-muted); text-wrap: balance; }
 .love-source { margin-top: 22px; text-align: center; font-size: 0.88rem; color: var(--dim); }
