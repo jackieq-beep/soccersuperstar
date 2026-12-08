@@ -249,6 +249,15 @@ body.menu-open { overflow: hidden; }
 .feature-card p { color: var(--muted); font-size: 0.96rem; }
 
 /* ─────────────────────────────────────────────
+   WHAT PLAYERS LOVE: four white cards
+───────────────────────────────────────────── */
+.love-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+.love-card { background: #ffffff; color: var(--ink); border-radius: var(--radius); padding: clamp(24px, 2.4vw, 32px); border-top: 8px solid var(--accent); }
+.love-card h3 { font-size: 1.15rem; line-height: 1.1; color: var(--bg); margin-bottom: 12px; }
+.love-card p { color: var(--ink-muted); text-wrap: balance; }
+.love-source { margin-top: 22px; text-align: center; font-size: 0.88rem; color: var(--dim); }
+
+/* ─────────────────────────────────────────────
    GAME MODES: numbered panels
 ───────────────────────────────────────────── */
 .modes-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; counter-reset: mode; }
@@ -526,6 +535,7 @@ html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h
   .nav a.nav-cta { margin-top: 14px; font-family: var(--body); letter-spacing: 0; font-size: 1.1rem; padding: 16px 30px; }
 
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
+  .love-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .feature-card:nth-child(even) { padding-top: 40px; }
   .footer-top { grid-template-columns: 1fr; }
 
@@ -567,6 +577,7 @@ html[lang="zh-Hans"] .hero h1, html[lang="ja"] .hero h1, html[lang="ar"] .hero h
   .feature-card p { font-size: 0.9rem; }
 
   .modes-grid { grid-template-columns: 1fr; gap: 16px; }
+  .love-grid { grid-template-columns: 1fr; gap: 16px; }
 
   .gallery-grid { grid-template-columns: 1fr 1fr; }
   .gallery-card.landscape { grid-column: 1 / -1; }
