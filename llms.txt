@@ -7,7 +7,7 @@ Soccer Superstar is made by Real Freestyle Soccer, part of Mobile Soccer. Player
 ## Main pages
 
 - [Home](https://www.simface.com/): Soccer Superstar | Free Football Game for iOS & Android (features, game modes, news, FAQ, contact)
-- [News](https://www.simface.com/#news): current and recent in-game events, with posted dates and event dates
+- [News](https://www.simface.com/news/): all in-game events and updates, each with its own page, posted date and event dates
 - [FAQ](https://www.simface.com/#faq): common questions about the game
 
 The site is also available in Simplified Chinese (/zh-cn/), Spanish (/es/), Portuguese (/pt/), French (/fr/), Arabic (/ar/), Indonesian (/id/) and Japanese (/ja/).
@@ -16,6 +16,12 @@ The site is also available in Simplified Chinese (/zh-cn/), Spanish (/es/), Port
 
 - [App Store](https://apps.apple.com/us/app/soccer-superstar/id1550945606)
 - [Google Play](https://play.google.com/store/apps/details?id=com.soccer.score.star)
+
+## Latest news
+
+- [Feast Your Way to Glory!](https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/): Thanksgiving event, Nov 24 – Dec 15, 2026
+- [Road to the Championship: New Daily Rotating Chapters](https://www.simface.com/news/road-to-the-championship-daily-chapters/): Nov 7 – Nov 14, 2026
+- [Trick, Kick, and Claim the Night!](https://www.simface.com/news/halloween-trick-kick-claim-the-night/): Halloween event, Nov 7 – Nov 15, 2026
 
 ## Game modes
 

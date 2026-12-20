@@ -722,3 +722,30 @@ html[lang="zh-Hans"] h1, html[lang="zh-Hans"] h2, html[lang="ja"] h1, html[lang=
   .hero-link span { animation: none !important; }
   .cookie-notice, .nav, .nav a, .mode-card h3, .feature-card img, .news-media img { transition: none !important; }
 }
+
+/* ─────────────────────────────────────────────
+   NEWS PAGES (/news/ and /news/<post>/)
+───────────────────────────────────────────── */
+.breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 28px; font-size: 0.9rem; color: var(--muted); }
+.breadcrumb a { color: var(--muted); }
+.breadcrumb a:hover { color: var(--accent); }
+.breadcrumb span[aria-hidden] { color: var(--dim); }
+.news .section-heading h1 { font-size: clamp(2.1rem, 4.6vw, 4.2rem); line-height: 1.08; letter-spacing: -0.01em; }
+.news-copy h3 a { color: inherit; }
+.news-copy h3 a:hover { color: var(--accent); }
+.news-more { display: inline-block; margin-top: 16px; font-size: 0.9rem; font-weight: 500; color: var(--accent); }
+.news-more:hover { text-decoration: underline; }
+.section-link { display: inline-block; margin-top: 18px; font-size: 0.95rem; font-weight: 500; color: var(--accent); }
+.section-link:hover { text-decoration: underline; }
+.post { padding-bottom: clamp(40px, 6vh, 70px); }
+.post > * { max-width: 860px; }
+.post h1 { font-size: clamp(2rem, 4.4vw, 3.8rem); line-height: 1.08; letter-spacing: -0.01em; margin: 14px 0 18px; }
+.post .news-when { font-size: 1rem; font-weight: 500; color: var(--text); margin-bottom: 30px; }
+.post-hero { margin: 0; border-radius: var(--radius); border: 1px solid var(--line); overflow: hidden; background: var(--panel); }
+.post-hero img { width: 100%; height: auto; display: block; }
+.post-body { margin-top: 32px; max-width: 700px; }
+.post-body p { font-size: 1.1rem; line-height: 1.7; color: var(--muted); margin-bottom: 18px; }
+.post-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+.post-more { padding-top: 0; }
+.post-more .section-heading { margin-bottom: 20px; }
+.post-more .section-heading h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
