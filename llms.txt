@@ -1,0 +1,70 @@
+# Soccer Superstar
+
+> Soccer Superstar is a free football game for iPhone, iPad and Android. Flick to shoot, bend it around the wall and find the top corner. 100M+ downloads, 4.7 stars from 3M+ reviews.
+
+Soccer Superstar is made by Real Freestyle Soccer, part of Mobile Soccer. Player movements come from motion capture of real star players. Matches are played in full 3D stadiums with realistic ball physics; AI defenders and keepers get harder as you move up the levels.
+
+## Main pages
+
+- [Home](https://www.simface.com/): Soccer Superstar | Free Football Game for iOS & Android (features, game modes, news, FAQ, contact)
+- [News](https://www.simface.com/news/): all in-game events and updates, each with its own page, posted date and event dates
+- [FAQ](https://www.simface.com/#faq): common questions about the game
+
+The site is also available in Simplified Chinese (/zh-cn/), Spanish (/es/), Portuguese (/pt/), French (/fr/), Arabic (/ar/), Indonesian (/id/) and Japanese (/ja/).
+
+## Download
+
+- [App Store](https://apps.apple.com/us/app/soccer-superstar/id1550945606)
+- [Google Play](https://play.google.com/store/apps/details?id=com.soccer.score.star)
+
+## Latest news
+
+- [Feast Your Way to Glory!](https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/): Thanksgiving event, Nov 24 – Dec 15, 2026
+- [Road to the Championship: New Daily Rotating Chapters](https://www.simface.com/news/road-to-the-championship-daily-chapters/): Nov 7 – Nov 14, 2026
+- [Trick, Kick, and Claim the Night!](https://www.simface.com/news/halloween-trick-kick-claim-the-night/): Halloween event, Nov 7 – Nov 15, 2026
+
+## Game modes
+
+- Main Levels: hundreds of levels, each a bit harder than the last; wins earn reward packs and player shards for unlocking new star players
+- Daily Challenge: a limited-time event (roughly monthly) with themed stadiums and exclusive gear
+- Road to the Championship: replay famous title runs by past world champions; chapters rotate daily
+- Training & Skills: drills for hitting targets and bending shots
+
+## Frequently asked questions
+
+### Is Soccer Superstar free to play?
+
+Yes. It's free to download and play on iOS and Android, with optional in-app purchases and ads.
+
+### What devices is Soccer Superstar on?
+
+Android phones and tablets through Google Play, iPhone and iPad through the App Store, and Amazon Fire tablets through the Amazon Appstore. It's rated Everyone.
+
+### How do the controls work?
+
+Swipe across the ball to shoot. The direction, speed and curve of your swipe decide where the ball goes. There are no buttons or joysticks.
+
+### How do I unlock new players?
+
+Playing the main levels earns reward packs and player shards. Once you have enough shards for a player, they join your squad.
+
+### Who makes Soccer Superstar?
+
+Real Freestyle Soccer, part of Mobile Soccer, the studio behind Football League 2027 and Top Football Manager.
+
+## Contact
+
+- Player support: soccersuperstarteam@gmail.com
+- Business and brand partnerships: jqiang@mobilesoccer.net (Mobile Soccer Media, https://www.mobilesoccer.net/)
+
+## Social
+
+- Facebook: https://www.facebook.com/playsoccersuperstar/
+- Instagram: https://www.instagram.com/soccersuperstarofficial/
+- TikTok: https://www.tiktok.com/@soccersuperstar
+
+## Optional
+
+- [Sitemap](https://www.simface.com/sitemap.xml)
+- [Privacy Policy](https://www.simface.com/privacy-policy/)
+- [Terms of Service](https://www.simface.com/terms-of-service/)

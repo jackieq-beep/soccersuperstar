@@ -138,4 +138,454 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <!-- news:start (written by _tools/build_news.py) -->
+  <url>
+    <loc>https://www.simface.com/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/zh-cn/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/es/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/pt/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/fr/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ar/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/id/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ja/news/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/thanksgiving-feast-your-way-to-glory/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/thanksgiving-feast-your-way-to-glory/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/es/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/id/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/road-to-the-championship-daily-chapters/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/road-to-the-championship-daily-chapters/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/halloween-trick-kick-claim-the-night/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/halloween-trick-kick-claim-the-night/"/>
+  </url>
+  <!-- news:end -->
 </urlset>

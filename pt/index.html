@@ -307,10 +307,13 @@
 
       <!-- ═══ NEWS ═══ -->
       <!-- To add a post: copy one <article class="news-card">, put it first, update the image, text and data-ends (YYYY-MM-DD).
-           Every post shows the date it was posted (<time class="news-date">, datetime = YYYY-MM-DD) and the event dates (<p class="news-when">). -->
+           Every post shows the date it was posted (<time class="news-date">, datetime = YYYY-MM-DD) and the event dates (<p class="news-when">).
+           Name the image soccer-superstar-news-<slug>.webp and use the same <slug> in the two /news/<slug>/ links:
+           running _tools/build_languages.py then writes the post's own page at /news/<slug>/ in every language. -->
       <section class="news section" id="news" data-ended-label="Evento encerrado">
         <div class="section-heading">
           <h2>Notícias</h2>
+          <a class="section-link" href="/pt/news/">Todas as notícias</a>
         </div>
         <div class="news-grid">
           <article class="news-card frame-cut" data-ends="2026-12-15">
@@ -320,9 +323,10 @@
             </div>
             <div class="news-copy">
               <div class="news-meta"><p class="news-tag">Evento</p><time class="news-date" datetime="2026-11-24">Publicado em 24 de nov. de 2026</time></div>
-              <h3>Banqueteie-se rumo à glória!</h3>
+              <h3><a href="/pt/news/thanksgiving-feast-your-way-to-glory/">Banqueteie-se rumo à glória!</a></h3>
               <p>O evento de Ação de Graças do Soccer Superstar começou! Jogue partidas ao vivo diárias em um campo de outono, pegue as tortas de abóbora no gramado para ganhar recompensas extras e some pontos diários para levar sua facção ao topo.</p>
               <p class="news-when">Datas do evento: 24 de nov. – 15 de dez. de 2026</p>
+              <a class="news-more" href="/pt/news/thanksgiving-feast-your-way-to-glory/">Ler mais</a>
             </div>
           </article>
           <article class="news-card frame-cut" data-ends="2026-11-14">
@@ -332,9 +336,10 @@
             </div>
             <div class="news-copy">
               <div class="news-meta"><p class="news-tag">Evento</p><time class="news-date" datetime="2026-11-07">Publicado em 7 de nov. de 2026</time></div>
-              <h3>Caminho para o Campeonato: novos capítulos diários rotativos</h3>
+              <h3><a href="/pt/news/road-to-the-championship-daily-chapters/">Caminho para o Campeonato: novos capítulos diários rotativos</a></h3>
               <p>O Caminho para o Campeonato ficou ainda mais empolgante com os novos capítulos diários rotativos! Entre em campo todos os dias para viver novas fases e desafios únicos. Teste suas habilidades enquanto os capítulos mudam a cada 24 horas. Conquiste a rotação diária para ganhar recompensas exclusivas e prove que você tem o que é preciso para ser o campeão definitivo. Não perca nem um dia de ação!</p>
               <p class="news-when">Datas do evento: 7 – 14 de nov. de 2026</p>
+              <a class="news-more" href="/pt/news/road-to-the-championship-daily-chapters/">Ler mais</a>
             </div>
           </article>
           <article class="news-card frame-cut" data-ends="2026-11-15">
@@ -344,9 +349,10 @@
             </div>
             <div class="news-copy">
               <div class="news-meta"><p class="news-tag">Evento</p><time class="news-date" datetime="2026-11-07">Publicado em 7 de nov. de 2026</time></div>
-              <h3>Gostosuras, chutes e conquiste a noite!</h3>
+              <h3><a href="/pt/news/halloween-trick-kick-claim-the-night/">Gostosuras, chutes e conquiste a noite!</a></h3>
               <p>O estádio fica assustador com a magia do Halloween tomando conta do campo! Entre em um gramado assombrado para partidas ao vivo diárias, pegue as velas brilhantes espalhadas pela grama para ganhar recompensas extras e aumente a pontuação diária da sua facção para conquistar a vitória final. Você vai vencer a escuridão ou levar um susto? Entre em campo, ilumine a noite e marque seu caminho até a glória!</p>
               <p class="news-when">Datas do evento: 7 – 15 de nov. de 2026</p>
+              <a class="news-more" href="/pt/news/halloween-trick-kick-claim-the-night/">Ler mais</a>
             </div>
           </article>
         </div>

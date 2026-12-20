@@ -11,6 +11,8 @@ Each file here (`zh-cn.json`, `es.json`, …) maps an English sentence on the pa
 2. Run `python3 _tools/build_languages.py`.
    It rebuilds all language pages and lists any English text that is still missing a translation
    (missing text stays in English on that page until it's added).
-3. Commit the updated `index.html`, the `_i18n/*.json` files and the rebuilt language folders.
+3. Commit the updated `index.html`, the `_i18n/*.json` files, the rebuilt language folders, `news/`, `*/news/` and `sitemap.xml`.
+
+The same run also builds a page for every news post (`/news/<slug>/`, see `_tools/build_news.py`), so a new post on the home page only needs the two `/news/<slug>/` links and the matching image name.
 
 `_english-strings.json` lists every English string on the page (`python3 _tools/build_languages.py --strings` refreshes it).

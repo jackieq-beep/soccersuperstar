@@ -155,6 +155,8 @@ def build(src, code, table):
     page = page.replace(f'data-lang="{code}">', f'data-lang="{code}" aria-current="true">', 1)
     # Google Play listing in the visitor's language
     page = page.replace("hl=en_US", f"hl={hl}")
+    # News links go to the post pages in this language (built by build_news.py)
+    page = page.replace('href="/news/', f'href="/{folder}/news/')
     return page, t
 
 
@@ -174,20 +176,28 @@ def main():
         src = en
 
     problems = 0
+    tables, seen = {}, {}
     for code in LANGS:
         path = ROOT / "_i18n" / f"{code}.json"
-        table = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        table = tables[code] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         page, t = build(src, code, table)
         page = page.replace('data-lang="en" aria-current="true">', 'data-lang="en">', 1)
         dest = ROOT / LANGS[code][0] / "index.html"
         dest.parent.mkdir(exist_ok=True)
         dest.write_text(page, encoding="utf-8")
-        unused = [k for k in table if k not in t.seen]
+        seen[code] = set(t.seen)
         status = "ok" if not t.missing else f"{len(t.missing)} missing"
-        print(f"{code:6} {status:12} -> {dest.relative_to(ROOT)}" + (f"   ({len(unused)} unused entries)" if unused else ""))
+        print(f"{code:6} {status:12} -> {dest.relative_to(ROOT)}")
         for s in t.missing:
             problems += 1
             print(f"         missing: {s[:90]}")
+    import build_news  # the news post pages, in every language
+    missing, news_seen = build_news.main()
+    problems += missing
+    for code in LANGS:
+        unused = [k for k in tables[code] if k not in seen[code] | news_seen.get(code, set())]
+        if unused:
+            print(f"{code:6} {len(unused)} unused entries in _i18n/{code}.json: " + "; ".join(u[:40] for u in unused[:5]))
     sys.exit(1 if problems else 0)
 
 
