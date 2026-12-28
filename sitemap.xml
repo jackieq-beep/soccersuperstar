@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.simface.com/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/"/>
@@ -141,7 +141,7 @@
   <!-- news:start (written by _tools/build_news.py) -->
   <url>
     <loc>https://www.simface.com/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://www.simface.com/zh-cn/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -169,7 +169,7 @@
   </url>
   <url>
     <loc>https://www.simface.com/es/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -183,7 +183,7 @@
   </url>
   <url>
     <loc>https://www.simface.com/pt/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -197,7 +197,7 @@
   </url>
   <url>
     <loc>https://www.simface.com/fr/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>https://www.simface.com/ar/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -225,7 +225,7 @@
   </url>
   <url>
     <loc>https://www.simface.com/id/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -239,7 +239,7 @@
   </url>
   <url>
     <loc>https://www.simface.com/ja/news/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/"/>
@@ -250,6 +250,118 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/"/>
     <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/es/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/pt/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/fr/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ar/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/id/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
+  </url>
+  <url>
+    <loc>https://www.simface.com/ja/news/winter-strike-in-the-snow/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.simface.com/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.simface.com/zh-cn/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.simface.com/es/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://www.simface.com/pt/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.simface.com/fr/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.simface.com/ar/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.simface.com/id/news/winter-strike-in-the-snow/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.simface.com/ja/news/winter-strike-in-the-snow/"/>
   </url>
   <url>
     <loc>https://www.simface.com/news/thanksgiving-feast-your-way-to-glory/</loc>
