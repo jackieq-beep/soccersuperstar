@@ -460,6 +460,7 @@ body.menu-open { overflow: hidden; }
 .news-copy .news-when { margin-top: 14px; font-size: 0.9rem; font-weight: 500; color: var(--text); }
 .news-copy h3 { font-size: clamp(1.25rem, 2.3vw, 1.9rem); line-height: 1.2; margin-bottom: 16px; }
 .news-copy p { color: var(--muted); }
+.news-copy p + p { margin-top: 14px; }
 .news-ended { opacity: 0.5; }
 .news-ended .news-tag { color: var(--muted); }
 
